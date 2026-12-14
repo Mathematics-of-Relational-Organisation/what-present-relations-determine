@@ -1,0 +1,22 @@
+% Keep the four common roles fixed. Only the attachment of d moves.
+\draw[gridline] (80,5) -- (80,63);
+\foreach \offset/\level/\host/\heading in
+  {0/44/e/{CROSSING},80/15/w/{INTERNAL}}{
+  \begin{scope}[shift={(\offset,0)}]
+    \node[platecap] at (40,61) {\heading};
+    \filldraw[fill=light,draw=accent,rounded corners=4mm,dashed]
+      (38,\level-9) rectangle (76,\level+9);
+    \foreach \role/\xx/\yy in {u/12/44,v/12/15,w/47/15,e/47/44,d/67/\level}{
+      \node[disc,font=\sffamily\bfseries] (\role) at (\xx,\yy) {\role};
+    }
+    \draw[wire,->,line width=1.4pt,brick] (e) to[bend right=18] (u);
+    \draw[wire,->] (u) to[bend right=18] (e);
+    \draw[wire,->] (u) -- (v);
+    \draw[wire,->] (u) -- (w);
+    \draw[wire,->] (v) -- (w);
+    \draw[wire,->] (e) to[bend left=15] (w);
+    \draw[wire,->] (w) to[bend left=15] (e);
+    \draw[wire,->] (\host) to[bend left=21] (d);
+    \draw[wire,->] (d) to[bend left=21] (\host);
+  \end{scope}
+}

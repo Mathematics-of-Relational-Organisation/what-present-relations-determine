@@ -1,0 +1,50 @@
+key	namespace	theorems
+run-lengths	CfD.Unary	contrast_iff first_failure shortest exact_roles state_injective
+joins	CfD.Routing	rectangle_of_roles recover_roles equality_of_roles
+recovery-renewal	CfD.Profiles	factor_iff factor_injective common_decoder sufficient minimal present_iff reader_predicts least_reader two_tests canonical_reader
+forget-route	CfD.Profiles	route_iff
+common-questions	CfD.CommonQuestions	label_free all_common profile_criterion
+inverse-profiles	CfD.Continuing	past return_value inverse_closed unreported
+matched-horizons	CfD.Horizons	backwards matched_words determined_iff
+directed-splits	CfD.Boundary	one_port all_inside certificate exhaustive divisions indistinguishable same_memory
+response-law	CfD.Forms	transport three diagonal third example_three
+two-encounters	CfD.Forms	symmetric involutive coherence compare same_score
+historical-meaning	CfD.History	from_forms to_forms return_meaning reads_forms_iff recovery_from_forms
+local-certificate	CfD.History	reflect_closed unique_of_recovers certificate_of_unique certified recovers_of_consistent decoder_iff
+infinite-counterexample	CfD.InfiniteHistory	bijective calibrated earlier no_return obstruction
+stopping-bound	CfD.Dimension	quiet_mem bound
+ordered-switching	CfD.Dimension	ordered_criterion
+ordered-switching	CfD.Switching	switching_iff scan_consistent necessary agree_rows historical_criterion
+restricted-reader	CfD.Switching	any_path baseline_live local_iff
+free-rows	CfD.Reduction	freely normalize
+minimum-rank	CfD.Minimum	constant_answer singleton separate multiple
+minimum-rank	CfD.ReturnReading	three_cases minimum_for_held_forms
+forced-exchange	CfD.Leaf	undo
+forced-exchange	CfD.Exchange	calibrated regular
+forced-exchange	CfD.Leaf	copies cover
+forced-exchange	CfD.Exchange	forced_exchange exchange_suffices reliability_iff historical_exchange
+nonadditive-example	CfD.Nonadditive	law cert reliable counterexample
+least-roles	CfD.Support	expand hidden least determined erasure
+triple-laws	CfD.Closure	table six from_records autonomous
+change-record	CfD.ThreeResponses	no_second_silence actual_answer iso conjugate same_future silent_equivalence switching onto_live preceding_change different_attempt
+participation	CfD.ThreeResponses	turnover participation only_exchange
+renewed-comparison	CfD.Presentation	same_turn
+renewed-comparison	CfD.Leaf	inverse next_silent difference_update
+two-reductions	CfD.Presentation	short_table
+two-reductions	CfD.Network	involution reverse_run
+two-reductions	CfD.Selection	counts reduced
+two-reductions	CfD.Presentation	fourth_law fourth_reliable
+order-selection	CfD.Selection	witnesses only_third only_fourth selected
+circulation	CfD.Circulation	attained least words covered matched realize
+reset	CfD.Renewal	lap transfer exact invariant characterization readout
+directed-counts	CfD.Presentation	long_table
+directed-counts	CfD.Network	counts inverse cal different_exterior first_three
+four-outcomes	CfD.Network	certificates recoverable origin_returns conflicting_AC conflicting_GD four_cases all_AB all_AC
+four-outcomes	CfD.Presentation	next_returns
+reading-costs	CfD.ReadingCosts	ab fg kernel guard_matters right_inverse free_ab free_fg reads_iff ab_test fg_test ab_iff fg_iff rank_bound rank_one rank_four minimum_ab minimum_fg
+prediction-recall	CfD.ReadingCosts	ac_start ac_third
+prediction-recall	CfD.Horizons	same_before before_exists same_earlier prediction_forces_recall report_recalls
+added-data	CfD.Existence	excludes empty_iff free_extension silent_singleton
+added-data	CfD.Unary	singleton_silent
+persistence	CfD.Existence	two_slices no_shared_witness unrestricted merge
+presence	CfD.Existence	factor blind status_additive

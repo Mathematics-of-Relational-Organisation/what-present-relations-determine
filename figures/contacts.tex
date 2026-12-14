@@ -1,0 +1,18 @@
+% A role carries its digit in a small badge. Arrows point at the updated role.
+\foreach \role/\digit/\xx/\yy/\dy in {e/0/14/33/6.6,a/1/52/33/6.6,b/2/93/50/6.6,c/3/144/50/6.6,d/4/118/14/-6.6}{
+  \node[disc,font=\sffamily\bfseries\large,minimum size=13mm] (\role) at (\xx,\yy) {\role};
+  \node[circle,inner sep=0pt,minimum size=5.2mm,fill=ink,text=white,
+        font=\sffamily\bfseries\scriptsize] at (\xx,\yy+\dy) {\digit};
+}
+\node[note] at (14,20) {receiver};
+\node[note] at (52,20) {partner};
+\draw[wire,->] (e) to[bend left=18] node[midway,above,note] {reply} (a);
+\draw[wire,->] (a) to[bend left=18] node[midway,below,note] {delivery} (e);
+\draw[wire,->,line width=1.4pt,brick] (a) to[bend left=15]
+   node[midway,above=1mm,lead,text=brick] {twice} (b);
+\draw[wire,->] (b) to[bend left=15] (a);
+\draw[wire,->] (b) -- (c);
+\draw[wire,->] (c) -- (d);
+\draw[wire,->] (b) to[bend left=13] (d);
+\draw[wire,->] (d) to[bend left=13] (b);
+\draw[wire,->] (d) -- (a);

@@ -1,0 +1,41 @@
+cff-version: "1.2.0"
+message: "Cite the manuscript for the mathematics. Cite the software version and Lean declaration for a formal result. Only the original Lean 4 and Python source code is licensed under Apache 2.0."
+type: software
+title: "What Present Relations Determine — Lean proofs and verification programs"
+authors:
+  - family-names: "Yaman"
+    given-names: "Serdar"
+    orcid: "https://orcid.org/0009-0005-8060-5126"
+repository-code: "https://github.com/Mathematics-of-Relational-Organisation/what-present-relations-determine"
+license-url: "https://github.com/Mathematics-of-Relational-Organisation/what-present-relations-determine/blob/v1.0.0/LICENSE"
+abstract: "The Lean development checks recovery criteria, switching, contact orders and reversible examples. The accompanying programs enumerate the finite histories, test matrix identities and reproduce the four combinations of recall and one-step prediction."
+keywords:
+  - "relational structures"
+  - "observability"
+  - "reversible dynamics"
+  - "finite automata"
+  - "prediction"
+  - "recoverability"
+  - "Lean 4"
+  - "formal verification"
+version: "1.0.0"
+doi: "10.5281/zenodo.25184290"
+date-released: "2026-12-14"
+preferred-citation:
+  type: book
+  title: "What Present Relations Determine — Hidden Histories, Recoverability, and Prediction"
+  authors:
+    - family-names: "Yaman"
+      given-names: "Serdar"
+      orcid: "https://orcid.org/0009-0005-8060-5126"
+  edition: "Review edition"
+  year: 2026
+  copyright: "© 2026 Serdar Yaman. All rights reserved."
+  license-url: "https://github.com/Mathematics-of-Relational-Organisation/what-present-relations-determine/blob/v1.0.0/LICENSE-DOCS"
+  version: "1.0.0"
+  collection-title: "The Mathematics of Relational Organisation"
+  volume: "I"
+  doi: "10.5281/zenodo.25184162"
+  publisher:
+    name: "Zenodo"
+  date-published: "2026-12-14"

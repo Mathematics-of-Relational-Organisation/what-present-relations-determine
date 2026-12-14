@@ -1,0 +1,18 @@
+
+\fill[light,rounded corners=1.5mm] (28,7) rectangle (106,59);
+\fill[brick!7!white,rounded corners=1.5mm] (109,7) rectangle (145,59);
+\node[platecap] at (67,54) {SAME HELD FORM};
+\node[platecap,text=brick] at (127,54) {FIRST DIFFERENCE};
+\foreach \x/\title in {37/Start,67/Attempt 1,97/Attempt 2,127/Attempt 3}{
+  \node[note] at (\x,45) {\title};
+}
+\foreach \y/\pathword/\first/\last in {33/AAA/A/1,15/CCA/C/2}{
+  \node[lead,anchor=west] at (10,\y) {\pathword};
+  \foreach \x/\value in {37/0,67/0,97/2}{
+    \node[disc] at (\x,\y) {\value};
+  }
+  \node[disc,draw=brick,text=brick] at (127,\y) {\last};
+  \foreach \x/\endx/\letter in {37/67/\first,67/97/\first,97/127/A}{
+    \draw[wire,->] (\x+6,\y) -- node[midway,above=0.4mm,platecap,text=ink] {\letter} (\endx-6,\y);
+  }
+}

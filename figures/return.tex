@@ -1,0 +1,12 @@
+
+\fill[light,rounded corners=2mm] (45,1) rectangle (106,51);
+\node[platecap] at (75.5,46) {THE SAME LAST CHANGE};
+\foreach \y/\a/\col/\result in {33/Red/brick/Return,13/Green/accent/No return}{
+  \draw[wire,->] (30,\y)--(50,\y);
+  \draw[wire,->] (66,\y)--(85,\y);
+  \node[state,draw=\col,text=\col] at (22,\y) {\a};
+  \node[state,draw=blueink,text=blueink] at (58,\y) {Blue};
+  \node[state,draw=brick,text=brick] at (93,\y) {Red};
+  \node[lead,anchor=west] at (115,\y) {\result};
+}
+\node[platecap] at (22,46) {EARLIER};

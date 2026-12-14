@@ -1,0 +1,29 @@
+import Lean.Util.CollectAxioms
+import Lean.Util.FoldConsts
+open Lean in
+#eval show CoreM Unit from do
+  let env ← getEnv
+  let modules : NameSet := .ofList [MODULES]
+  let allowed := #[`propext, `Classical.choice, `Quot.sound]
+  for m in modules do
+    unless env.allImportedModuleNames.contains m do throwError "missing module {m}"
+  let localName := fun n => match env.getModuleIdxFor? n with
+    | none => false
+    | some i => modules.contains env.allImportedModuleNames[i.toNat]!
+  for (n, ci) in env.constants.map₁.toList do
+    unless localName n do continue
+    let some idx := env.getModuleIdxFor? n | throwError "missing owner {n}"
+    let owner := env.allImportedModuleNames[idx.toNat]!
+    if ci.isUnsafe then throwError "unsafe declaration {n}"
+    match ci with
+    | .axiomInfo _ => throwError "local axiom {n}"
+    | _ => pure ()
+    let deps ← collectAxioms n
+    let extra := deps.filter fun ax => !allowed.contains ax
+    unless extra.isEmpty do throwError "unexpected axiom dependencies {n} {extra}"
+    let value := ci.value? (allowOpaque := true)
+    let refs := ci.type.getUsedConstants ++ (value.map fun e => e.getUsedConstants).getD #[]
+    let edges := (refs.filter localName).map toString
+    let kind := if ci.isPartial then "partial" else if ci.isTheorem then "theorem" else "other"
+    IO.println (Json.compress (toJson #[toJson owner.toString, toJson n.toString, toJson kind,
+      toJson (deps.map toString), toJson edges]))

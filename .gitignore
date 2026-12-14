@@ -1,0 +1,16 @@
+# Local dependencies and generated Lean files
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+# Typesetting and interpreter caches
+.build/
+__pycache__/
+*.py[cod]
+# Local editor settings and operating system metadata
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~

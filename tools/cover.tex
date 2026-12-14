@@ -1,0 +1,41 @@
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.south west)},x=1mm,y=1mm]
+\fill[ink] (0,0) rectangle (210,297);
+\fill[mid] (25,264) rectangle (185,264.4);
+\fill[white] (25,25) rectangle (185,25.2);
+\clip (0,52) rectangle (210,159);
+\foreach \k in {0,...,22} {
+  \pgfmathsetmacro{\h}{(\k-11)*3.3}
+  \draw[line width=.35pt,color=mid!70!ink]
+     (-5,101+\h) .. controls (40,102+\h*1.45) and (46,103-\h) .. (85,101-\h*.46)
+     .. controls (126,99+\h*.22) and (145,96+\h*1.55) .. (215,104+\h*.47);
+}
+\foreach \a in {0,...,9}{
+  \pgfmathsetmacro{\b}{62+\a*8.8}
+  \draw[color=white!52!ink,line width=.35pt] (85,101) -- (155,\b);
+  \draw[fill=ink,draw=mid] (155,\b) circle (.9);
+}
+\draw[mid,line width=.4pt] (85,56) -- (85,146);
+\draw[white,line width=.65pt] (85,101) circle (7);
+\fill[white] (85,101) circle (1.85);
+\fill[orange!75!white] (155,62+\bookfocus*8.8) circle (2);
+\end{scope}
+\end{tikzpicture}
+\vspace*{2mm}
+{\color{mid}\sffamily\bfseries\small\serieslabel\hfill\MakeUppercase{\bookpart}\par}
+\vspace*{20mm}
+{\raggedright\color{white}\fontsize{34}{39}\selectfont\bfseries\bookdisplay\par}
+\vspace*{6mm}
+{\raggedright\color{mid}\fontsize{17}{22}\selectfont\itshape\booksubtitle\par}
+\vfill
+{\color{white}\sffamily\large\bfseries\bookauthor\hfill
+\normalsize\mdseries\bookdate\par}
+\vspace*{1mm}
+{\sffamily\footnotesize
+\href{https://orcid.org/\bookorcid}{\textcolor{mid}{ORCID \bookorcid}}%
+\ifdefempty{\bookdoi}{}{\hfill\href{https://doi.org/\bookdoi}{\textcolor{mid}{DOI \bookdoi}}}\par}
+\vspace*{1mm}
+{\color{white}\sffamily\footnotesize © 2026 Serdar Yaman. All rights reserved.\par}
+\vspace*{7mm}
+\clearpage

@@ -1,0 +1,49 @@
+% Shared settings for the introduction and all three volumes.
+\usepackage{amsmath,amssymb,amsthm,fancyhdr,tikz,etoolbox}
+\usetikzlibrary{calc}
+\input{palette.tex}
+\IfFontExistsTF{DejaVu Sans Mono}{\setmonofont{DejaVu Sans Mono}[Scale=.84]}{%
+ \IfFontExistsTF{Menlo}{\setmonofont{Menlo}[Scale=.84]}{}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}\sffamily\bookshort}
+\fancyhead[R]{\footnotesize\sffamily\bfseries\color{accent}\bookpart}
+\fancyfoot[L]{\footnotesize\color{accent}\sffamily\seriesname}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ruleink}\leaders\hrule height .4pt\hfill}}
+\setlength{\headheight}{24pt}
+\setlength{\headsep}{6mm}
+\setlength{\footskip}{12mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+\sloppy
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\allowdisplaybreaks
+\AtBeginEnvironment{longtable}{\small}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-17pt plus -2pt minus -1pt}
+  {6pt}{\normalfont\Large\sffamily\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-13pt}
+  {4pt}{\normalfont\large\sffamily\bfseries\color{accent}}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{0pt}{-11pt}
+  {3pt}{\normalfont\normalsize\sffamily\bfseries\color{ink}}}
+\let\bookcontents\tableofcontents
+\renewcommand{\tableofcontents}{{\small\setlength{\parskip}{0pt}%
+  \ifdefstring{\bookpart}{Volume II}{\setstretch{0.93}}{\setstretch{0.96}}%
+  \bookcontents}\clearpage}
+\makeatother
+\newcommand{\roomfor}[1]{\par\penalty0\vskip0pt\relax
+  \ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi}
+\newcommand{\bookfigure}[2]{\par\addvspace{6pt}\noindent
+  \begin{minipage}{\linewidth}
+    \centering\includegraphics[width=\linewidth]{#1}\par
+    \vspace{3pt}\raggedright\small\color{ink}#2
+    \vspace{5pt}\par{\color{ruleink}\hrule height .4pt}
+  \end{minipage}\par\addvspace{6pt}}
+\providecommand{\Needspace}[1]{\roomfor{#1}}

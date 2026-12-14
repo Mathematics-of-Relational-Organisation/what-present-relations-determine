@@ -1,0 +1,54 @@
+{
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiler_only_partial_evaluators": [],
+  "configuration_sha256": {
+    "what-present-relations-determine/lake-manifest.json": "15d2a9d2e0fa437ba8f55a3f2c81fedfb345dc66d9c7afe38741a28793265f41",
+    "what-present-relations-determine/lakefile.toml": "d3b4ecc5efb5febdd9dc2507c7ea54e179389c2b3c8ecd87b649044b26274b63",
+    "what-present-relations-determine/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "identical_duplicate_theorems": 0,
+  "logical_declarations": 640,
+  "modules": 31,
+  "modules_per_repository": {
+    "what-present-relations-determine": 31
+  },
+  "source_sha256": {
+    "CfD": "c15a1f130895c58f7c4ea9a4b0f5adcdc6ed4196c9260e13a3044382948c8ec0",
+    "CfD.Boundary": "5505e04eac579bfc84b9c0f60776f05aacd55551fe4ae76b848a2b40b155b2d9",
+    "CfD.Circulation": "d699cd0f5cd6d736db745249e7b7ad9a8617dfc7d9baefe22bb019d4794d6664",
+    "CfD.Closure": "60eaf3dc54b580817c5606d72ab4ff1d0fb570a1aec2884a234e8117b5726835",
+    "CfD.CommonQuestions": "b9c54b702fd2dccbeabd29221714f39d60f4c39071d968c87f2f296721766026",
+    "CfD.Continuing": "2bb0b88c5b450ef1a0e0a0ed5e3d5ebd1bb477c51dc063367445b0554529b976",
+    "CfD.Dimension": "da00c2f5903634b37ef76d50a183eb7e33403bc5f34ec3da83a8d9ae907c6603",
+    "CfD.Exchange": "7d378a84e5200f9c4b2f7807639a95e25736d88e6d85e7d619e279788175bae0",
+    "CfD.Existence": "5d9786f46812259abb7cb12a993a08de28c8aed3a7aee54212fe381c361079eb",
+    "CfD.Forms": "2f904173c23abd391920468e3cf01d5f616aef47d7d3c858b700ba3b7a0c39a8",
+    "CfD.History": "d2b1a7d73b8357da75837a7f89f8786e5340cb1aac58946af6b72751b783074e",
+    "CfD.Horizons": "0b3f814e48013022c8ebae0885eac00c18d640c5744b1de4493d2aa93e91f60f",
+    "CfD.InfiniteHistory": "c1aee241d4d7947cb6197eecbb1f10966ccab329de3accf47e6c7f5f4c5cb74e",
+    "CfD.Leaf": "51801354c31a70b9dd79628d18551cb049581288875b6c88061753e32dabf4b0",
+    "CfD.Minimum": "d86c786fb97b107d8215af0211f615dcafeb7b9a03527454411a52ae150cc44c",
+    "CfD.Network": "1f405a1fb3db9c409f2f2e587915e6c5afb6892ec987c6a3b22a89fd796854b2",
+    "CfD.Nonadditive": "9b523beebc4643bb8982477389caad561b246ebbffe23a7715678d3a84e3ef81",
+    "CfD.Observation": "8f133a88658d2c6c5f1199dd1872887d1da5a6a3407aad0805e4b47ee5481e6a",
+    "CfD.Presentation": "cf5c269eea7c372a7ca096434bbcbec1121c62d32d4368cf0149195a3383d21b",
+    "CfD.Profiles": "9dc33022dd22751a6481494880642ab9bdbd0c4b868fa6fced8906191fab4b0d",
+    "CfD.ReadingCosts": "45b3bd4387315e4e208843a2a971635fe937ddd4cf742449ac08ba8fce529db2",
+    "CfD.Reduction": "57aaed407d8e8d18f903940b4c75374ba1c5a579281ceb2e6a90fb9145eed582",
+    "CfD.Renewal": "2667c5b6cbb3ff3d5b48fa7c0676b21bad97b706a8ede5902f6345a344c7569c",
+    "CfD.ReturnReading": "04463a49a1a86b0bc1124f736f694e85a1b8aa6d5b99f418f5f9f102120cefec",
+    "CfD.Routing": "7972ac1c58d61663fc4c0a17d80e4995d4383d3d506b263e065b5b4fbf655117",
+    "CfD.Selection": "8ec30d3df0376d3e3d6633d2c4b403bbe51f0765e179f006b03e40d8d985ea7b",
+    "CfD.Separation": "77a42a52854565577a45ebc4d3a1b4c280d8ba352a4a72bd610d4e372799a286",
+    "CfD.Support": "ba27347fed39a3b8294bfc58ac6c9ded431f3a2ca334c971a98ec18f73b4c426",
+    "CfD.Switching": "07c6d928c47c0338f6d80ffe2f419212f8ffbf2d8eba6b36d8c6a8f814e113ce",
+    "CfD.ThreeResponses": "635eb41457aab6c84d6a274abb8a3c0d5954eee03519af1f9472bededd1384f0",
+    "CfD.Unary": "6d8e3d01eaaee796c217bcbda8062acca900db2b53d98e122fa2eb1b509c72b2"
+  },
+  "theorems_including_generated": 361,
+  "toolchain": "leanprover/lean4:v4.36.0"
+}

@@ -1,0 +1,29 @@
+{
+  "series": "The Mathematics of Relational Organisation",
+  "volume": "Volume I",
+  "title": "What Present Relations Determine",
+  "subtitle": "Hidden Histories, Recoverability, and Prediction",
+  "author": "Serdar Yaman",
+  "date": "December 2026",
+  "edition": "Review edition",
+  "slug": "what-present-relations-determine",
+  "requires": [],
+  "leanRoots": [
+    "."
+  ],
+  "orcid": "0009-0005-8060-5126",
+  "version": "1.0.0",
+  "release_date": "2026-12-14",
+  "publication_doi": "10.5281/zenodo.25184162",
+  "software_doi": "10.5281/zenodo.25184290",
+  "summary": "When does a present record determine a hidden history or a future response? This volume gives criteria for recovery and prediction under unreported choices of route. Finite reversible examples separate recall from one-step agreement and show when agreement at every future horizon forces agreement at every past depth.",
+  "software_summary": "The Lean development checks recovery criteria, switching, contact orders and reversible examples. The accompanying programs enumerate the finite histories, test matrix identities and reproduce the four combinations of recall and one-step prediction.",
+  "keywords": [
+    "relational structures",
+    "observability",
+    "reversible dynamics",
+    "finite automata",
+    "prediction",
+    "recoverability"
+  ]
+}

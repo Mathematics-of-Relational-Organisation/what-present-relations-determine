@@ -1,0 +1,10 @@
+
+\node[platecap] at (99,54) {SAME FORM AFTER ONE ATTEMPT?};
+\node[platecap,align=left,anchor=west] at (2,52) {IS RETURN\\DETERMINED?};
+\foreach \x/\a in {73/Yes,126/No} \node[lead] at (\x,45) {\a};
+\foreach \y/\a in {32/Yes,12/No} \node[lead,anchor=west] at (14,\y) {\a};
+\foreach \x/\y/\pair/\out in {73/32/{A, B}/{next 0},126/32/{F, G}/{next 2 or 1},73/12/{A, C}/{next 0},126/12/{G, D}/{next 1 or 2}}{
+  \fill[light,rounded corners=1mm] (\x-25,\y-9) rectangle (\x+25,\y+9);
+  \node[lead] at (\x,\y+3) {\pair};
+  \node[note] at (\x,\y-3.5) {\out};
+}

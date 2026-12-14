@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\usepackage{fontspec,amsmath,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[paperwidth=160mm,paperheight=68mm,margin=0mm]{geometry}
+\input{palette.tex}
+\pagestyle{empty}
+\tikzset{
+  disc/.style={circle,draw=accent,fill=white,text=accent,inner sep=0pt,minimum size=10mm,font=\bfseries},
+  wire/.style={color=ink,line width=.55pt,>={Stealth[length=2mm]}},
+  gridline/.style={color=ruleink,line width=.37pt},
+  curve/.style={color=accent,line width=1.25pt,line cap=round,line join=round},
+  lead/.style={text=ink,font=\sffamily\bfseries\small},
+  platecap/.style={text=accent,font=\sffamily\bfseries\scriptsize},
+  note/.style={text=ink,font=\sffamily\small},
+  state/.style={fill=white,line width=.8pt,rounded corners=1mm,font=\sffamily\bfseries\small,minimum width=16mm,minimum height=9mm}
+}
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(current page.south west)},text=ink]
+\input{diagram.tex}
+\end{scope}
+\end{tikzpicture}
+\end{document}
